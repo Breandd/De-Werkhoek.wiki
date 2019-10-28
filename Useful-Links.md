@@ -1,4 +1,3 @@
-# Useful links
 In dit document vindt u alle links die handig zijn voor je examens
 
 ## Kerntaak 1
