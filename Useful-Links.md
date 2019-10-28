@@ -7,6 +7,10 @@ https://www.lucidchart.com
 
 https://www.youtube.com/watch?v=zid-MVo7M-E
 
+### Wireframes
+
+[https://www.figma.com](https://www.figma.com)
+
 ## Kerntaak 2
 
 ### FOSUserbundle
