@@ -3,6 +3,8 @@ In dit document vindt u alle links die handig zijn voor je examens
 ## Kerntaak 1
 
 ### Use Case Diagrams
+https://www.lucidchart.com
+
 https://www.youtube.com/watch?v=zid-MVo7M-E
 
 ## Kerntaak 2
