@@ -14,10 +14,15 @@ https://www.youtube.com/watch?v=zid-MVo7M-E
 ### Ontwikkelomgeving
 
 PHPStorm: https://www.jetbrains.com/phpstorm/download/download-thanks.html?platform=windows
+
 XAMMP: https://www.apachefriends.org/xampp-files/7.3.11/xampp-windows-x64-7.3.11-0-VC15-installer.exe
+
 COMPOSER: https://getcomposer.org/download/
+
 GIT: https://github.com/git-for-windows/git/releases/download/v2.23.0.windows.1/Git-2.23.0-64-bit.exe
+
 NODEJS: https://nodejs.org/dist/v12.13.0/node-v12.13.0-x64.msi
+
 OPERA: https://www.opera.com/computer/thanks?ni=stable&os=windows
 
 ## Kerntaak 2
