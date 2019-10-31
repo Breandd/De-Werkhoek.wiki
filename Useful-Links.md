@@ -25,6 +25,10 @@ NODEJS: https://nodejs.org/dist/v12.13.0/node-v12.13.0-x64.msi
 
 OPERA: https://www.opera.com/computer/thanks?ni=stable&os=windows
 
+### Fix install symfony
+
+https://stackoverflow.com/questions/39786363/authentication-required-packagist-org-laravel-installation
+
 ## Kerntaak 2
 
 ### FOSUserbundle
