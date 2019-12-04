@@ -36,3 +36,6 @@ https://ourcodeworld.com/articles/read/794/how-to-install-and-configure-fosuserb
 
 ### Bootstrap 4 snippets
 https://startbootstrap.com/snippets/
+
+### Swiftmailer
+[https://codereviewvideos.com/course/symfony-4-beginners-tutorial/video/symfony-4-contact-form](https://codereviewvideos.com/course/symfony-4-beginners-tutorial/video/symfony-4-contact-form)
