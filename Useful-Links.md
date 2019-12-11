@@ -39,3 +39,6 @@ https://startbootstrap.com/snippets/
 
 ### Swiftmailer
 [https://codereviewvideos.com/course/symfony-4-beginners-tutorial/video/symfony-4-contact-form](https://codereviewvideos.com/course/symfony-4-beginners-tutorial/video/symfony-4-contact-form)
+
+### Collection of forms
+https://github.com/ninsuo/symfony-collection
